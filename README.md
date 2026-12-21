@@ -1,26 +1,23 @@
 # OpenRA
 
-A Libre/Free Real Time Strategy game engine supporting early Westwood classics.
+Play classic real-time strategy games on a free, open-source engine. This fork tracks [OpenRA](https://github.com/OpenRA/OpenRA).
 
-* Website: [https://www.openra.net](https://www.openra.net)
-* Chat: [#openra on Libera](ircs://irc.libera.chat:6697/openra) ([web](https://web.libera.chat/#openra)) or [Discord](https://discord.openra.net) ![Discord Badge](https://discordapp.com/api/guilds/153649279762694144/widget.png)
-* Repository: [https://github.com/OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) ![Continuous Integration](https://github.com/OpenRA/OpenRA/workflows/Continuous%20Integration/badge.svg)
+[Download the game](https://www.openra.net/) · [Build locally](INSTALL.md) · [Player guide](https://github.com/OpenRA/OpenRA/wiki/Playing-the-game) · [FAQ](https://github.com/OpenRA/OpenRA/wiki/FAQ)
 
-Please read the [FAQ](https://github.com/OpenRA/OpenRA/wiki/FAQ) in our [Wiki](https://github.com/OpenRA/OpenRA/wiki) and report problems at [https://github.com/OpenRA/OpenRA/issues](https://github.com/OpenRA/OpenRA/issues).
-
-Join the [Forum](https://forum.openra.net/) for discussion.
-
-## Play
-
-Distributed mods include a reimagining of
-
-* Command & Conquer: Red Alert
-* Command & Conquer: Tiberian Dawn
-* Dune 2000
+Choose **Red Alert**, **Tiberian Dawn** or **Dune 2000**. Start a skirmish to try the controls before joining a multiplayer match.
 
 EA has not endorsed and does not support this product.
 
-Check our [Playing the Game](https://github.com/OpenRA/OpenRA/wiki/Playing-the-game) Guide to win multiplayer matches.
+## Explore a map
+
+[![Desert Rats map preview](mods/cnc/maps/desert-rats-cnc/map.png)](mods/cnc/maps/desert-rats-cnc/)
+
+Compare the [Desert Rats files](mods/cnc/maps/desert-rats-cnc/) with the [mapping tutorial](https://github.com/OpenRA/OpenRA/wiki/Mapping).
+
+[Forum](https://forum.openra.net/) · [Discord](https://discord.openra.net) · [IRC](https://web.libera.chat/#openra) · [Report an issue](https://github.com/OpenRA/OpenRA/issues)
+
+<details>
+<summary>Build, contribute, create maps and run servers</summary>
 
 ## Contribute
 
@@ -48,6 +45,8 @@ Check our [Playing the Game](https://github.com/OpenRA/OpenRA/wiki/Playing-the-g
 * Sponsor a [mirror server](https://github.com/OpenRA/OpenRAWebsiteV3/tree/master/packages) if you have some bandwidth to spare.
 * You can immediately set up a [Dedicated](https://github.com/OpenRA/OpenRA/wiki/Dedicated-Server) Game Server.
 
+</details>
+
 ## License
 Copyright (c) OpenRA Developers and Contributors
 This file is part of OpenRA, which is free software. It is made
@@ -56,5 +55,5 @@ as published by the Free Software Foundation, either version 3 of
 the License, or (at your option) any later version. For more
 information, see [COPYING](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING).
 
-# Sponsors
+## Sponsors
 Free code signing on Windows provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
